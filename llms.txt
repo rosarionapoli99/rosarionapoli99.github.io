@@ -5,7 +5,7 @@
 Rosario Napoli is a Ph.D. student in the National Ph.D. Program in Artificial Intelligence for Health and Life Sciences at Campus Bio-Medico University of Rome and the University of Messina, and a member of the Future Computing Research Laboratory (FCRLab) at the Department of Mathematics, Computer Science, Physics, and Earth Sciences (MIFT).
 His research lies at the intersection of Graph Data Science, Artificial Intelligence, and Big Data Analytics, with a focus on Knowledge Graphs. He develops models and embedding techniques that capture structure, semantics, and dynamics in large-scale networks, and studies how relational learning and neural graph models can represent and infer complex relationships.
 
-Profiles: ORCID: https://orcid.org/0009-0006-2760-9889; Google Scholar: https://scholar.google.com/citations?user=V5WYmKAAAAAJ; Semantic Scholar: https://www.semanticscholar.org/author/2347551981; OpenAlex: https://openalex.org/authors/A5025888096; Scopus: https://www.scopus.com/authid/detail.uri?authorId=59669684600
+Profiles: ORCID: https://orcid.org/0009-0006-2760-9889; Google Scholar: https://scholar.google.com/citations?user=V5WYmKAAAAAJ; Semantic Scholar: https://www.semanticscholar.org/author/2347551981; OpenAlex: https://openalex.org/authors/A5025888096; Scopus: https://www.scopus.com/authid/detail.uri?authorId=59669684600; LinkedIn: https://www.linkedin.com/in/rosario-napoli-12926a26b/
 
 ## Research themes
 
