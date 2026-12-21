@@ -1,0 +1,362 @@
+{
+ "author": "Rosario Napoli",
+ "orcid": "https://orcid.org/0009-0006-2760-9889",
+ "updated": "2026-12-21",
+ "publications": [
+  {
+   "title": "From Simple Road Graphs to Event-Centric Knowledge Graphs for Urban Road Safety Analysis",
+   "authors": [
+    "Annamaria Ficara",
+    "Gabriele Morabito",
+    "Rosario Napoli",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Maria Fazio"
+   ],
+   "year": 2026,
+   "date": "2026-09-01",
+   "venue_full": "2026 IEEE International Conference on eScience (eScience)",
+   "doi": "10.1109/escience70237.2026.00154",
+   "arxiv": null,
+   "pdf": null,
+   "abstract": "Prioritizing road maintenance and safety interventions requires identifying which road segments are truly critical, yet the two dominant approaches address this only partially: topology-based centrality measures capture structural importance but ignore accident history, while accident statistics capture safety risk but ignore network structure. Road networks are traditionally modeled as simple graphs, where intersections and road segments are represented, respectively, as nodes and edges. In our approach, this modeling is reversed: road segments become nodes, while intersections define the edges connecting them. This transformation enables Graph Data Science centrality measures to directly identify important road segments while providing the basis for semantic enrichment. We integrate OpenStreetMap road data with real-world open data from the Municipality of Messina (Sicily, Italy) on traffic accidents and vehicles and people involved to construct an eventcentric Knowledge Graph. A Simple Graph representing only the road topology is then obtained as a projection of the Knowledge Graph, enabling a direct comparison between conventional and semantically enriched representations. We apply Graph Data Science techniques to compare multiple centrality measures through correlation analysis and the identification of the highest-ranked road segments. Experimental results show that semantic enrichment significantly changes both the relationships among centrality measures and the ranking of critical road segments, demonstrating that event-centric Knowledge Graphs support more informed prioritization of road maintenance and safety interventions.",
+   "keywords": [
+    "event-centric knowledge graph",
+    "road network",
+    "urban road safety",
+    "traffic accidents",
+    "centrality measures",
+    "OpenStreetMap",
+    "road segment prioritization"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/event-centric-kg-road-safety-escience2026/"
+  },
+  {
+   "title": "Homomorphic Encryption in Graph Databases for GPS-Based Knowledge Graphs",
+   "authors": [
+    "Armando Ruggeri",
+    "Rosario Napoli",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Maria Fazio"
+   ],
+   "year": 2026,
+   "date": "2026-09-01",
+   "venue_full": "2026 IEEE International Conference on eScience (eScience)",
+   "doi": "10.1109/escience70237.2026.00155",
+   "arxiv": null,
+   "pdf": null,
+   "abstract": "This paper presents a privacy-preserving framework for managing GPS-based knowledge graphs using homomorphic encryption within graph databases. We implement a Paillierbased encryption library as a custom extension for two graph database engines, Neo4j and Memgraph, and evaluate its performance on a transportation knowledge graph derived from a real GTFS public transport network feed. The proposed framework supports three core operations: encrypting all geospatial node coordinates, computing encrypted nearest-node queries, and assigning encrypted distances to graph relationships without exposing plaintext coordinates during query execution. Experimental results assess the feasibility of the two systems for real-time deployment by measuring performance as the Paillier key size increases and cryptographic cost becomes the dominant bottleneck. Overall, the study demonstrates that homomorphic encryption can be integrated directly into graph database workflows to support confidential graph analytics with acceptable overhead, preserving the declarative query model while protecting sensitive location data.",
+   "keywords": [
+    "homomorphic encryption",
+    "graph databases",
+    "Paillier cryptosystem",
+    "privacy-preserving graph analytics",
+    "GPS data",
+    "GTFS",
+    "Neo4j",
+    "Memgraph"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/homomorphic-encryption-graph-databases-escience2026/"
+  },
+  {
+   "title": "Typed-Centrality Grounding for Agentic GraphRAG: A Symbolic Approach for Reasoning",
+   "authors": [
+    "Rosario Napoli",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Maria Fazio"
+   ],
+   "year": 2026,
+   "date": "2026-06-01",
+   "venue_full": "2026 IEEE Symposium on Computers and Communications (ISCC)",
+   "doi": "10.1109/iscc70364.2026.11739974",
+   "arxiv": "2611.09414",
+   "pdf": "https://arxiv.org/pdf/2611.09414",
+   "abstract": "Knowledge Graphs (KGs) and Large Language Models (LLMs) represent two approaches for knowledge representation and reasoning over heterogeneous data. Recent research has explored their integration through Graph Retrieval-Augmented Generation (GraphRAG) systems, which use KGs to provide structured context to LLMs. However, existing GraphRAG approaches treat KGs as homogeneous graphs and rely on textual similarity between the input prompt and the context, rather than using it as a source of deterministic knowledge. This work proposes an agent-based GraphRAG system that introduces a symbolic layer to integrate deterministic reasoning alongside text similarities. This approach is based on typed centrality measures that are computed separately for each specific KG’s class. This information is used to build a symbolic representation that is provided to the LLM as a deterministic source. The proposed system was mathematically validated and evaluated on a real-world POLE (Person, Object, Location, Event) dataset, comparing reasoning and information retrieval with and without the symbolic layer. The results indicate that our approach leads to responses that are more consistent and accurate with the context, improving the generated outputs.",
+   "keywords": [
+    "GraphRAG",
+    "agentic RAG",
+    "LLM agents",
+    "knowledge graph grounding",
+    "typed centrality",
+    "heterogeneous knowledge graphs",
+    "symbolic reasoning",
+    "POLE dataset"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/typed-centrality-graphrag-iscc2026/"
+  },
+  {
+   "title": "Graph Data Science for Multi-Omics: Revealing Hidden Cancer Patterns Through both Global and Community Centrality Analyses",
+   "authors": [
+    "Rosario Napoli",
+    "Fabrizio Celesti",
+    "Maria Fazio",
+    "Giovanni Lonia",
+    "Massimo Villari",
+    "Antonio Celesti"
+   ],
+   "year": 2026,
+   "date": "2026-06-01",
+   "venue_full": "2026 IEEE Symposium on Computers and Communications (ISCC)",
+   "doi": "10.1109/iscc70364.2026.11740045",
+   "arxiv": null,
+   "pdf": null,
+   "abstract": "Integrating heterogeneous multi-omics data remains a major challenge in computational biology, because many existing methods either sacrifice relational structure to gain predictive accuracy or rely on homogeneous graph representations that cannot capture the full complexity of biological systems. Graph Data Science (GDS) offers a complementary perspective by providing a methodology that extracts qualitative, quantitative and interpretable features. In this work, we apply GDS to multi-omics integration on Knowledge Graphs (KGs) layers that encode a heterogeneous, semantically typed network of biological entities. The proposed multi-level framework combines a global analysis to characterize the overall composition of the multi-omics KG, with a local analysis, where intra-community centrality scores highlight biologically relevant hubs that are suppressed in the global ranking. We evaluate the framework in the TCGA-BRCA dataset, demonstrating that the two-level GDS methodology recovers biologically meaningful insights associated with cancer-relevant patterns that a global analysis would miss.",
+   "keywords": [
+    "graph data science",
+    "multi-omics",
+    "cancer",
+    "centrality analysis",
+    "community detection",
+    "TCGA-BRCA",
+    "breast cancer"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/multi-omics-graph-data-science-iscc2026/"
+  },
+  {
+   "title": "Logical Scalability in Big Data Architectures: Impact of Data Modeling on the Database Layer",
+   "authors": [
+    "Rosario Napoli",
+    "Mark Adrian Gambito",
+    "Antonio Celesti",
+    "Maria Fazio"
+   ],
+   "year": 2026,
+   "date": "2026-05-01",
+   "venue_full": "2026 IEEE 26th International Symposium on Cluster, Cloud and Internet Computing Workshops (CCGridW)",
+   "doi": "10.1109/ccgridw69005.2026.00023",
+   "arxiv": "2611.09346",
+   "pdf": "https://arxiv.org/pdf/2611.09346",
+   "abstract": "In modern Big Data architectures, scalability is often addressed through infrastructural expansion, involving vertical or horizontal scaling to manage growing data volumes. However, this hardware-centric perspective overlooks the logical scalability of the storage layer. A central challenge lies in how data modeling choices affect the storage layer of big data architectures. Specifically, when the data model is misaligned with the underlying query patterns, performance bottlenecks emerge and persist regardless of the available computational resources. This paper investigates the concept of logical scalability by conducting a comparative performance analysis of Document, Graph and Multi-Model database paradigms under varying workloads, queries and dataset scales. Our results demonstrate that performance degradation caused by model misalignment cannot be mitigated by additional computational resources alone. Increasing the number of machines while retaining a structurally inadequate data model yields performance equivalent to or worse than a single-machine configuration, as distributed coordination overhead compounds the inefficiencies of the underlying logical model. We demonstrate that efficiency is maximized when the logical structure of the database aligns with the inherent nature of the data and the intended analysis scope, a condition that proves to be more decisive than any infrastructural scaling strategy.",
+   "keywords": [
+    "logical scalability",
+    "data modeling",
+    "NoSQL",
+    "document databases",
+    "graph databases",
+    "multi-model databases",
+    "benchmark"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/logical-scalability-big-data-ccgrid2026/"
+  },
+  {
+   "title": "Bi-view Embedding Fusion: A Hybrid Learning Approach for Knowledge Graph’s Nodes Classification Addressing Problems with Limited Data",
+   "authors": [
+    "Rosario Napoli",
+    "Giovanni Lonia",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Maria Fazio"
+   ],
+   "year": 2025,
+   "date": "2026-04-01",
+   "venue_full": "International Joint Conference on Knowledge Graphs (IJCKG 2025), Lecture Notes in Computer Science, Springer",
+   "doi": "10.1007/978-981-95-5009-8_2",
+   "arxiv": "2511.13044",
+   "pdf": "https://arxiv.org/pdf/2511.13044",
+   "abstract": "Traditional Machine Learning (ML) methods require large amounts of data to perform well, limiting their applicability in sparse or incomplete scenarios and forcing the usage of additional synthetic data to improve the model training. To overcome this challenge, the research community is looking more and more at Graph Machine Learning (GML) as it offers a powerful alternative by using relationships within data. However, this method also faces limitations, particularly when dealing with Knowledge Graphs (KGs), which can hide huge information due to their semantic nature. This study introduces Bi-View, a novel hybrid approach that increases the informative content of node features in KGs to generate enhanced Graph Embeddings (GEs) that are used to improve GML models without relying on additional synthetic data. The proposed work combines two complementary GE techniques: Node2Vec, which captures structural patterns through unsupervised random walks, and GraphSAGE, which aggregates neighbourhood information in a supervised way. Node2Vec embeddings are first computed to represent the graph topology, and node features are then enriched with centrality-based metrics, which are used as input for the GraphSAGE model. Moreover, a fusion layer combines the original Node2Vec embeddings with the GraphSAGE-influenced representations, resulting in a dual-perspective embedding space. Such a fusion captures both topological and semantic properties of the graph, enabling the model to exploit informative features that may exist in the dataset but that are not explicitly represented. Our approach improves downstream task performance, especially in scenarios with poor initial features.",
+   "keywords": [
+    "node classification",
+    "knowledge graph embeddings",
+    "Node2Vec",
+    "GraphSAGE",
+    "embedding fusion",
+    "transductive and inductive learning",
+    "limited data"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/bi-view-embedding-fusion-ijckg2025/"
+  },
+  {
+   "title": "Bi-View Fusion: Combining Transductive and Inductive Embeddings for Knowledge Graph’s Nodes Classification",
+   "authors": [
+    "Rosario Napoli",
+    "Giovanni Lonia",
+    "Maria Fazio",
+    "Massimo Villari",
+    "Antonio Celesti"
+   ],
+   "year": 2026,
+   "date": "2026-01-01",
+   "venue_full": "SSRN preprint 7067218",
+   "doi": "10.2139/ssrn.7067218",
+   "arxiv": null,
+   "pdf": null,
+   "abstract": "Node classification on knowledge graphs (KGs) is challenged by sparse node features and implicit semantics encoded in graph topology rather than explicit attributes, limiting the applicability of conventional graph machine learning (GML) approaches. This paper proposes Bi-View, a hybrid embedding strategy that addresses these limitations by enriching node features through the combination of Node2Vec structural embeddings and graph-theoretic centrality metrics used as auxiliary input to GraphSAGE. The resulting structural and neighbourhood-aggregated representations are subsequently fused by a supervised multilayer perceptron (FusionNet), trained jointly with cross-entropy and online hard triplet loss to produce discriminative embeddings that capture both topological and task-specific semantic information. The proposed approach is evaluated on five heterogeneous KG datasets across four embedding dimensionalities (d in {8, 16, 32, 64}) using a multi-axis evaluation framework comprising intrinsic cluster separability (Silhouette Score), cluster-to-class alignment (Adjusted Rand Index), and downstream macro F1-score computed over 20 independent repetitions with 95% confidence intervals. Ten methods are compared under a unified experimental protocol: Node2Vec, GraphSAGE, GAT, GIN, RGCN, TransE, RotatE, HAN, an ablated variant (Bi-View-Pure), and the full Bi-View pipeline. Experimental results indicate that Bi-View achieves competitive node classification performance among methods that do not condition on explicit relation-type labels, and the multi-axis evaluation reveals non-trivial discrepancies between intrinsic embedding geometry and downstream discriminative utility.",
+   "keywords": [
+    "node classification",
+    "knowledge graph embeddings",
+    "Node2Vec",
+    "GraphSAGE",
+    "GAT",
+    "GIN",
+    "RGCN",
+    "TransE",
+    "RotatE",
+    "HAN",
+    "triplet loss",
+    "embedding fusion"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/bi-view-fusion-transductive-inductive-embeddings/"
+  },
+  {
+   "title": "Designing for the Invisible Child: Towards Privacy-by-Design in Extended Reality for Children",
+   "authors": [
+    "Maria Teresa Reggio",
+    "Daryn Calangi",
+    "Rosario Napoli",
+    "Antonino Galletta",
+    "Maria Fazio",
+    "Massimo Villari"
+   ],
+   "year": 2026,
+   "date": "2026-01-01",
+   "venue_full": "SSRN preprint 7244720",
+   "doi": "10.2139/ssrn.7244720",
+   "arxiv": null,
+   "pdf": null,
+   "abstract": "Extended Reality (XR) systems deployed in educational, therapeutic, and entertainment contexts involving children continuously collect sensitive biometric and behavioural data (gaze, gesture, voice, and physiological signals) in ways that are largely invisible to young users and caregivers. Existing privacy regulations define legal obligations but offer no operative design guidance specific to the XR sensor pipeline, and no engineering framework currently addresses the developmental diversity of child users across the full age range of zero to eighteen. Building on a PRISMA-ScR-compliant scoping review of 162 studies and an analysis of five regulatory instruments, this paper makes three contributions. The XR Privacy Risk Taxonomy for Children (XPRTC) defines nine categories of sensor-pipeline privacy risk and rates their severity across three developmental bands (0-6, 6-12, and 12-18 years). The XR Privacy-by-Design for Minors framework (XPBD-M) answers these risks with 19 design patterns grouped into four families and states how each family changes across the three bands. A reference prototype on two Meta Quest headsets shows that child-safe defaults can be set before the application receives its first runtime callback. A gap analysis of four deployed XR systems finds that only one of the 16 application-level patterns, parental consent infrastructure, is fully documented in any system. All patterns are grounded in GDPR Art. 25, COPPA (2025), the UK Age Appropriate Design Code, the Digital Services Act Guidelines (2025), and the EU AI Act.",
+   "keywords": [
+    "privacy by design",
+    "extended reality",
+    "children",
+    "XR sensors",
+    "GDPR",
+    "COPPA",
+    "EU AI Act",
+    "scoping review"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/invisible-child-privacy-by-design-xr/"
+  },
+  {
+   "title": "Knowledge Graphs-Driven Intelligence for Distributed Decision Systems",
+   "authors": [
+    "Rosario Napoli",
+    "Gabriele Morabito",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Maria Fazio"
+   ],
+   "year": 2025,
+   "date": "2025-12-01",
+   "venue_full": "Proceedings of the 18th IEEE/ACM International Conference on Utility and Cloud Computing (UCC 2025)",
+   "doi": "10.1145/3773274.3774268",
+   "arxiv": "2602.07614",
+   "pdf": "https://arxiv.org/pdf/2602.07614",
+   "abstract": "Modern distributed decision-making systems face significant challenges arising from data heterogeneity, dynamic environments, and the need for decentralized coordination. This paper introduces the Knowledge Sharing paradigm as an innovative approach that uses the semantic richness of Knowledge Graphs (KGs) and the representational power of Graph Embeddings (GEs) to achieve decentralized intelligence. Our architecture empowers individual nodes to locally construct semantic representations of their operational context, iteratively aggregating embeddings through neighbor-based exchanges using GraphSAGE. This iterative local aggregation process results in a dynamically evolving global semantic abstraction called Knowledge Map, enabling coordinated decision-making without centralized control. To validate our approach, we conduct extensive experiments under a distributed resource orchestration use case. We simulate different network topologies and node workloads, analyzing the local semantic drift of individual nodes. Experimental results confirm that our distributed knowledge-sharing mechanism effectively maintains semantic coherence and adaptability, making it suitable for complex and dynamic environments such as Edge Computing, IoT, and multi-agent systems.",
+   "keywords": [
+    "knowledge graphs",
+    "distributed decision systems",
+    "knowledge sharing",
+    "graph embeddings",
+    "GraphSAGE",
+    "decentralized coordination",
+    "edge computing",
+    "IoT"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/kg-driven-intelligence-distributed-decision-ucc2025/"
+  },
+  {
+   "title": "How to evaluate NoSQL Database Paradigms for Knowledge Graph Processing",
+   "authors": [
+    "Rosario Napoli",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Maria Fazio"
+   ],
+   "year": 2025,
+   "date": "2025-12-01",
+   "venue_full": "Proceedings of the IEEE/ACM 12th International Conference on Big Data Computing, Applications and Technologies (BDCAT 2025)",
+   "doi": "10.1145/3773276.3774296",
+   "arxiv": "2602.07612",
+   "pdf": "https://arxiv.org/pdf/2602.07612",
+   "abstract": "Knowledge Graph (KG) processing faces critical infrastructure challenges in selecting optimal NoSQL database paradigms, as traditional performance evaluations rely on static benchmarks that fail to capture the complexity of real-world KG workloads. Although the big data field offers numerous comparative studies, in the KG context DBMS selection remains predominantly ad-hoc, leaving practitioners without systematic guidance for matching storage technologies to specific KG characteristics and query requirements. This paper presents a KG-specific benchmarking framework that employs connectivity density, scale, and introduces a graph-centric metric, namely Semantic Richness (SR), within a four-tier query methodology to reveal performance crossover points across Document-Oriented, Graph, and Multi-Model DBMSs. We conduct an empirical evaluation on the FAERS adverse event KG at three scales, comparing paradigms from simple filtering to deep traversal, and provide metric-driven, evidence-based guidelines for aligning NoSQL paradigm selection with graph size, connectivity, and semantic richness.",
+   "keywords": [
+    "NoSQL",
+    "knowledge graph processing",
+    "benchmarking",
+    "Neo4j",
+    "MongoDB",
+    "ArangoDB",
+    "graph databases"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/nosql-paradigms-kg-processing-bdcat2025/"
+  },
+  {
+   "title": "Improving Graph Embeddings in Machine Learning Using Knowledge Completion with Validation in a Case Study on COVID-19 Spread",
+   "authors": [
+    "Rosario Napoli",
+    "Gabriele Morabito",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Maria Fazio"
+   ],
+   "year": 2025,
+   "date": "2025-11-13",
+   "venue_full": "2025 IEEE International Conference on Knowledge Graph (ICKG)",
+   "doi": "10.1109/ickg66886.2025.00046",
+   "arxiv": "2511.12071",
+   "pdf": "https://arxiv.org/pdf/2511.12071",
+   "abstract": "The rise of graph-structured data has driven major advances in Graph Machine Learning (GML), where graph embeddings (GEs) map features from Knowledge Graphs (KGs) into vector spaces, enabling tasks like node classification and link prediction. However, since GEs are derived from explicit topology and features, they may miss crucial implicit knowledge hidden in seemingly sparse datasets, affecting graph structures and their representation. We propose a GML pipeline that integrates a Knowledge Completion (KC) phase to uncover latent dataset semantics before embedding generation. Focusing on transitive relations, we model hidden connections with decay-based inference functions, reshaping graph topology, with consequences on embedding dynamics and aggregation processes in GraphSAGE and Node2Vec. Experiments show that our GML pipeline significantly alters the embedding space geometry, demonstrating that its introduction is not just a simple enrichment but a transformative step that redefines graph representation quality.",
+   "keywords": [
+    "knowledge graph completion",
+    "graph embeddings",
+    "GraphSAGE",
+    "graph machine learning",
+    "COVID-19 spread",
+    "Neo4j"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/knowledge-completion-graph-embeddings-ickg2025/"
+  },
+  {
+   "title": "Unlocking Advanced Graph Machine Learning Insights through Knowledge Completion on Neo4j Graph Database",
+   "authors": [
+    "Rosario Napoli",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Maria Fazio"
+   ],
+   "year": 2025,
+   "date": "2025-07-02",
+   "venue_full": "2025 IEEE Symposium on Computers and Communications (ISCC)",
+   "doi": "10.1109/iscc65549.2025.11325776",
+   "arxiv": "2511.11399",
+   "pdf": "https://arxiv.org/pdf/2511.11399",
+   "abstract": "Graph Machine Learning (GML) with Graph Databases (GDBs) has gained significant relevance in recent years, due to its ability to handle complex interconnected data and apply ML techniques using Graph Data Science (GDS). However, a critical gap exists in the current way GDB-GML applications analyze data, especially in terms of Knowledge Completion (KC) in Knowledge Graphs (KGs). In particular, current architectures ignore KC, working on datasets that appear incomplete or fragmented, despite they actually contain valuable hidden knowledge. This limitation may cause wrong interpretations when these data are used as input for GML models. This paper proposes an innovative architecture that integrates a KC phase into GDB-GML applications, demonstrating how revealing hidden knowledge can heavily impact datasets’ behavior and metrics. For this purpose, we introduce scalable transitive relationships, which are links that propagate information over the network and modelled by a decay function, allowing a deterministic knowledge flows across multiple nodes. Experimental results demonstrate that our intuition radically reshapes both topology and overall dataset dynamics, underscoring the need for this new GDB-GML architecture to produce better models and unlock the full potential of graph-based data analysis.",
+   "keywords": [
+    "knowledge completion",
+    "graph machine learning",
+    "Neo4j",
+    "graph databases",
+    "transitive relationships",
+    "Graph Data Science"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/knowledge-completion-neo4j-gml-iscc2025/"
+  },
+  {
+   "title": "A Bio-inspired Leader-Based Energy Management System for Drone Fleets",
+   "authors": [
+    "Rosario Napoli",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Maria Fazio"
+   ],
+   "year": 2025,
+   "date": "2025-02-21",
+   "venue_full": "European Conference on Service-Oriented and Cloud Computing (ESOCC 2025), Lecture Notes in Computer Science, Springer",
+   "doi": "10.1007/978-3-031-84617-5_5",
+   "arxiv": "2511.12070",
+   "pdf": "https://arxiv.org/pdf/2511.12070",
+   "abstract": "Drones are embedded systems (ES) used across a wide range of fields, from photography to shipments and even during crisis management for searching, rescuing and damage assessment activities. However, their limited battery life and high energy consumption are very important challenges, especially in networked systems where multiple drones must communicate with a Ground Base Station (GBS). This study addresses these limitations by proposing the implementation of a bio-inspired leader-based energy management system for drone fleets. Inspired by bio-behavioral models, the algorithm dynamically chooses a single drone as a Leader in a cluster to handle long-range communication with the GBS, allowing other drones to preserve their energy. The effectiveness of the proposed bio-inspired algorithm is evaluated by varying network sizes and configurations. The results demonstrate that our approach significantly increases network efficiency and service time by removing useless energy consumption communications.",
+   "keywords": [
+    "drone fleets",
+    "UAV",
+    "energy management",
+    "bio-inspired algorithms",
+    "leader election",
+    "embedded systems"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/bio-inspired-energy-management-drone-fleets-esocc2025/"
+  }
+ ]
+}

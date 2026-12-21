@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homomorphic Encryption in Graph Databases for GPS-Based Knowledge Graphs — Ruggeri et al. (2026)</title>
+<meta name="description" content="This paper presents a privacy-preserving framework for managing GPS-based knowledge graphs using homomorphic encryption within graph databases. We implement a Paillierbased encryption library as a custom extension for two graph database engines, Neo4j and Memgraph, and evaluate its performance on a ">
+<link rel="canonical" href="https://rosarionapoli99.github.io/papers/homomorphic-encryption-graph-databases-escience2026/">
+<link rel="alternate" type="text/plain" title="LLM summary" href="https://rosarionapoli99.github.io/llms.txt">
+<link rel="alternate" type="application/json" href="https://rosarionapoli99.github.io/publications.json">
+<meta name="citation_title" content="Homomorphic Encryption in Graph Databases for GPS-Based Knowledge Graphs">
+<meta name="citation_author" content="Armando Ruggeri">
+<meta name="citation_author" content="Rosario Napoli">
+<meta name="citation_author" content="Antonio Celesti">
+<meta name="citation_author" content="Massimo Villari">
+<meta name="citation_author" content="Maria Fazio">
+<meta name="citation_publication_date" content="2026/09/01">
+<meta name="citation_doi" content="10.1109/escience70237.2026.00155">
+<meta name="citation_conference_title" content="2026 IEEE International Conference on eScience (eScience)">
+<meta name="citation_abstract_html_url" content="https://rosarionapoli99.github.io/papers/homomorphic-encryption-graph-databases-escience2026/">
+<meta name="citation_keywords" content="homomorphic encryption">
+<meta name="citation_keywords" content="graph databases">
+<meta name="citation_keywords" content="Paillier cryptosystem">
+<meta name="citation_keywords" content="privacy-preserving graph analytics">
+<meta name="citation_keywords" content="GPS data">
+<meta name="citation_keywords" content="GTFS">
+<meta name="citation_keywords" content="Neo4j">
+<meta name="citation_keywords" content="Memgraph">
+<meta property="og:title" content="Homomorphic Encryption in Graph Databases for GPS-Based Knowledge Graphs">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://rosarionapoli99.github.io/papers/homomorphic-encryption-graph-databases-escience2026/", "url": "https://rosarionapoli99.github.io/papers/homomorphic-encryption-graph-databases-escience2026/", "headline": "Homomorphic Encryption in Graph Databases for GPS-Based Knowledge Graphs", "name": "Homomorphic Encryption in Graph Databases for GPS-Based Knowledge Graphs", "author": [{"@type": "Person", "name": "Armando Ruggeri"}, {"@type": "Person", "name": "Rosario Napoli", "@id": "https://orcid.org/0009-0006-2760-9889", "sameAs": "https://orcid.org/0009-0006-2760-9889"}, {"@type": "Person", "name": "Antonio Celesti"}, {"@type": "Person", "name": "Massimo Villari"}, {"@type": "Person", "name": "Maria Fazio"}], "datePublished": "2026-09-01", "isPartOf": {"@type": "PublicationEvent", "name": "2026 IEEE International Conference on eScience (eScience)"}, "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1109/escience70237.2026.00155"}], "sameAs": ["https://doi.org/10.1109/escience70237.2026.00155"], "keywords": "homomorphic encryption, graph databases, Paillier cryptosystem, privacy-preserving graph analytics, GPS data, GTFS, Neo4j, Memgraph", "about": [{"@type": "Thing", "name": "homomorphic encryption"}, {"@type": "Thing", "name": "graph databases"}, {"@type": "Thing", "name": "Paillier cryptosystem"}, {"@type": "Thing", "name": "privacy-preserving graph analytics"}, {"@type": "Thing", "name": "GPS data"}, {"@type": "Thing", "name": "GTFS"}, {"@type": "Thing", "name": "Neo4j"}, {"@type": "Thing", "name": "Memgraph"}], "abstract": "This paper presents a privacy-preserving framework for managing GPS-based knowledge graphs using homomorphic encryption within graph databases. We implement a Paillierbased encryption library as a custom extension for two graph database engines, Neo4j and Memgraph, and evaluate its performance on a transportation knowledge graph derived from a real GTFS public transport network feed. The proposed framework supports three core operations: encrypting all geospatial node coordinates, computing encrypted nearest-node queries, and assigning encrypted distances to graph relationships without exposing plaintext coordinates during query execution. Experimental results assess the feasibility of the two systems for real-time deployment by measuring performance as the Paillier key size increases and cryptographic cost becomes the dominant bottleneck. Overall, the study demonstrates that homomorphic encryption can be integrated directly into graph database workflows to support confidential graph analytics with acceptable overhead, preserving the declarative query model while protecting sensitive location data."}</script>
+<style>
+:root{--ink:#1d1f23;--mute:#5d6470;--line:#e3e5e8;--acc:#1f5f8b;--bg:#fbfbfa}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+main{max-width:46rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1{font-size:2.1rem;line-height:1.15;margin:0 0 .3rem;font-weight:600}
+h2{font:600 .78rem/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin:3rem 0 1rem;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.08rem;line-height:1.35;margin:0 0 .25rem;font-weight:600}
+a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:2px}
+.role{color:var(--mute);margin:0 0 1rem}
+.links,.plinks{font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-wrap:wrap;gap:.35rem 1rem;padding:0;margin:.4rem 0;list-style:none}
+.theme{margin:0 0 1.25rem}.theme p{margin:.2rem 0;color:var(--mute)}
+article.pub{margin:0 0 1.6rem}
+.meta{font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mute);margin:0}
+.me{font-weight:600;color:var(--ink)}
+.kw{font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mute)}
+details{margin-top:.3rem}summary{cursor:pointer;font:14px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--acc)}
+.abs{margin:.5rem 0 0}
+pre{background:#f1f2f3;border:1px solid var(--line);padding:.8rem;overflow:auto;font-size:13px;line-height:1.45}
+footer{margin-top:3rem;color:var(--mute);font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+</style>
+</head>
+<body><main>
+<p class="meta"><a href="../../">← Rosario Napoli</a></p>
+<h1 style="font-size:1.6rem">Homomorphic Encryption in Graph Databases for GPS-Based Knowledge Graphs</h1>
+<p class="meta">Armando Ruggeri, <span class="me">Rosario Napoli</span>, Antonio Celesti, Massimo Villari, Maria Fazio</p>
+<p class="meta"><em>2026 IEEE International Conference on eScience (eScience)</em>, 2026 · DOI <a href="https://doi.org/10.1109/escience70237.2026.00155">10.1109/escience70237.2026.00155</a></p>
+<ul class="plinks"><li><a href="https://doi.org/10.1109/escience70237.2026.00155">DOI</a></li><li><a href="https://www.semanticscholar.org/paper/0937dfb5498aa48985ad54d6fd859892925b7390">Semantic Scholar</a></li></ul>
+<p class="kw">Keywords: homomorphic encryption, graph databases, Paillier cryptosystem, privacy-preserving graph analytics, GPS data, GTFS, Neo4j, Memgraph</p>
+<h2>Abstract</h2><p>This paper presents a privacy-preserving framework for managing GPS-based knowledge graphs using homomorphic encryption within graph databases. We implement a Paillierbased encryption library as a custom extension for two graph database engines, Neo4j and Memgraph, and evaluate its performance on a transportation knowledge graph derived from a real GTFS public transport network feed. The proposed framework supports three core operations: encrypting all geospatial node coordinates, computing encrypted nearest-node queries, and assigning encrypted distances to graph relationships without exposing plaintext coordinates during query execution. Experimental results assess the feasibility of the two systems for real-time deployment by measuring performance as the Paillier key size increases and cryptographic cost becomes the dominant bottleneck. Overall, the study demonstrates that homomorphic encryption can be integrated directly into graph database workflows to support confidential graph analytics with acceptable overhead, preserving the declarative query model while protecting sensitive location data.</p>
+
+<h2>Cite</h2>
+<pre>@inproceedings{Ruggeri2026homomorphic,
+  title = {{Homomorphic Encryption in Graph Databases for GPS-Based Knowledge Graphs}},
+  author = {Armando Ruggeri and Rosario Napoli and Antonio Celesti and Massimo Villari and Maria Fazio},
+  year = {2026},
+  booktitle = {2026 IEEE International Conference on eScience (eScience)},
+  doi = {10.1109/escience70237.2026.00155}
+}</pre>
+<footer>Last updated 2026-12-21. Machine-readable: <a href="https://rosarionapoli99.github.io/llms.txt">llms.txt</a> · <a href="https://rosarionapoli99.github.io/llms-full.txt">llms-full.txt</a> · <a href="https://rosarionapoli99.github.io/publications.json">publications.json</a> · <a href="https://rosarionapoli99.github.io/publications.bib">BibTeX</a></footer>
+</main></body></html>
