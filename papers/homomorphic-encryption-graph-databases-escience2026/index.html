@@ -45,6 +45,7 @@ article.pub{margin:0 0 1.6rem}
 .meta{font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mute);margin:0}
 .me{font-weight:600;color:var(--ink)}
 .kw{font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mute)}
+.glance dt{font-weight:600;margin-top:.6em}.glance dd{margin:0 0 0 1.2em}
 details{margin-top:.3rem}summary{cursor:pointer;font:14px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--acc)}
 .abs{margin:.5rem 0 0}
 pre{background:#f1f2f3;border:1px solid var(--line);padding:.8rem;overflow:auto;font-size:13px;line-height:1.45}
@@ -58,6 +59,7 @@ footer{margin-top:3rem;color:var(--mute);font:13px/1.5 system-ui,-apple-system,"
 <p class="meta"><em>2026 IEEE International Conference on eScience (eScience)</em>, 2026 · DOI <a href="https://doi.org/10.1109/escience70237.2026.00155">10.1109/escience70237.2026.00155</a></p>
 <ul class="plinks"><li><a href="https://doi.org/10.1109/escience70237.2026.00155">DOI</a></li><li><a href="https://www.semanticscholar.org/paper/0937dfb5498aa48985ad54d6fd859892925b7390">Semantic Scholar</a></li></ul>
 <p class="kw">Keywords: homomorphic encryption, graph databases, Paillier cryptosystem, privacy-preserving graph analytics, GPS data, GTFS, Neo4j, Memgraph</p>
+<h2>At a glance</h2><dl class="glance"><dt>Problem</dt><dd>Running graph analytics on GPS-based knowledge graphs without exposing plaintext coordinates.</dd><dt>Method</dt><dd>Paillier-based homomorphic encryption library implemented as a custom extension for Neo4j and Memgraph, supporting encryption of all geospatial node coordinates, encrypted nearest-node queries and encrypted distances on relationships.</dd><dt>Data</dt><dd>Transportation knowledge graph built from a real GTFS public-transport feed.</dd><dt>Compared with</dt><dd>Neo4j vs Memgraph, across increasing Paillier key sizes.</dd><dt>Findings</dt><dd>Homomorphic encryption can be integrated directly into graph-database workflows with acceptable overhead while keeping the declarative query model; cryptographic cost becomes the dominant bottleneck as key size grows.</dd></dl><p class="kw">Source: published abstract.</p>
 
 <h2>Abstract</h2><p>This paper presents a privacy-preserving framework for managing GPS-based knowledge graphs using homomorphic encryption within graph databases. We implement a Paillierbased encryption library as a custom extension for two graph database engines, Neo4j and Memgraph, and evaluate its performance on a transportation knowledge graph derived from a real GTFS public transport network feed. The proposed framework supports three core operations: encrypting all geospatial node coordinates, computing encrypted nearest-node queries, and assigning encrypted distances to graph relationships without exposing plaintext coordinates during query execution. Experimental results assess the feasibility of the two systems for real-time deployment by measuring performance as the Paillier key size increases and cryptographic cost becomes the dominant bottleneck. Overall, the study demonstrates that homomorphic encryption can be integrated directly into graph database workflows to support confidential graph analytics with acceptable overhead, preserving the declarative query model while protecting sensitive location data.</p>
 
@@ -69,5 +71,5 @@ footer{margin-top:3rem;color:var(--mute);font:13px/1.5 system-ui,-apple-system,"
   booktitle = {2026 IEEE International Conference on eScience (eScience)},
   doi = {10.1109/escience70237.2026.00155}
 }</pre>
-<footer>Last updated 2026-12-21. Machine-readable: <a href="https://rosarionapoli99.github.io/llms.txt">llms.txt</a> · <a href="https://rosarionapoli99.github.io/llms-full.txt">llms-full.txt</a> · <a href="https://rosarionapoli99.github.io/publications.json">publications.json</a> · <a href="https://rosarionapoli99.github.io/publications.bib">BibTeX</a></footer>
+<footer>Last updated 2026-12-22. Machine-readable: <a href="https://rosarionapoli99.github.io/llms.txt">llms.txt</a> · <a href="https://rosarionapoli99.github.io/llms-full.txt">llms-full.txt</a> · <a href="https://rosarionapoli99.github.io/publications.json">publications.json</a> · <a href="https://rosarionapoli99.github.io/publications.bib">BibTeX</a></footer>
 </main></body></html>

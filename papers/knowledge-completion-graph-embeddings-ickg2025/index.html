@@ -45,6 +45,7 @@ article.pub{margin:0 0 1.6rem}
 .meta{font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mute);margin:0}
 .me{font-weight:600;color:var(--ink)}
 .kw{font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mute)}
+.glance dt{font-weight:600;margin-top:.6em}.glance dd{margin:0 0 0 1.2em}
 details{margin-top:.3rem}summary{cursor:pointer;font:14px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--acc)}
 .abs{margin:.5rem 0 0}
 pre{background:#f1f2f3;border:1px solid var(--line);padding:.8rem;overflow:auto;font-size:13px;line-height:1.45}
@@ -58,6 +59,7 @@ footer{margin-top:3rem;color:var(--mute);font:13px/1.5 system-ui,-apple-system,"
 <p class="meta"><em>2025 IEEE International Conference on Knowledge Graph (ICKG)</em>, 2025 · DOI <a href="https://doi.org/10.1109/ickg66886.2025.00046">10.1109/ickg66886.2025.00046</a></p>
 <ul class="plinks"><li><a href="https://doi.org/10.1109/ickg66886.2025.00046">DOI</a></li><li><a href="https://arxiv.org/abs/2511.12071">arXiv:2511.12071</a></li><li><a href="https://arxiv.org/pdf/2511.12071">PDF</a></li><li><a href="https://www.semanticscholar.org/paper/0dd2b81253fe5e3f03af90f051c38cd2b2c5180a">Semantic Scholar</a></li></ul>
 <p class="kw">Keywords: knowledge graph completion, graph embeddings, GraphSAGE, graph machine learning, COVID-19 spread, Neo4j</p>
+<h2>At a glance</h2><dl class="glance"><dt>Problem</dt><dd>Graph embeddings built only from explicit topology miss implicit knowledge in sparse datasets.</dd><dt>Method</dt><dd>Knowledge Completion phase before embedding: transitive relationships inferred with a decay-based function, then GraphSAGE and Node2Vec embeddings (Neo4j GDS).</dd><dt>Data</dt><dd>Office-building face-to-face contact data (COVID-19 spread case study).</dd><dt>Compared with</dt><dd>The same pipeline without Knowledge Completion.</dd><dt>Findings</dt><dd>Contacts grow from 1,694 to 1,882; the average Euclidean shift of node embeddings is 0.83 for Node2Vec and 0.041 for GraphSAGE; the top-10 PageRank ranking changes.</dd></dl><p class="kw">Source: arXiv:2511.12071.</p>
 <p><strong>TL;DR</strong> (Semantic Scholar): A GML pipeline is proposed that integrates a Knowledge Completion (KC) phase to uncover latent dataset semantics before embedding generation, and model hidden connections with decay-based inference functions, reshaping graph topology.</p>
 <h2>Abstract</h2><p>The rise of graph-structured data has driven major advances in Graph Machine Learning (GML), where graph embeddings (GEs) map features from Knowledge Graphs (KGs) into vector spaces, enabling tasks like node classification and link prediction. However, since GEs are derived from explicit topology and features, they may miss crucial implicit knowledge hidden in seemingly sparse datasets, affecting graph structures and their representation. We propose a GML pipeline that integrates a Knowledge Completion (KC) phase to uncover latent dataset semantics before embedding generation. Focusing on transitive relations, we model hidden connections with decay-based inference functions, reshaping graph topology, with consequences on embedding dynamics and aggregation processes in GraphSAGE and Node2Vec. Experiments show that our GML pipeline significantly alters the embedding space geometry, demonstrating that its introduction is not just a simple enrichment but a transformative step that redefines graph representation quality.</p>
 
@@ -71,5 +73,5 @@ footer{margin-top:3rem;color:var(--mute);font:13px/1.5 system-ui,-apple-system,"
   eprint = {2511.12071},
   archivePrefix = {arXiv}
 }</pre>
-<footer>Last updated 2026-12-21. Machine-readable: <a href="https://rosarionapoli99.github.io/llms.txt">llms.txt</a> · <a href="https://rosarionapoli99.github.io/llms-full.txt">llms-full.txt</a> · <a href="https://rosarionapoli99.github.io/publications.json">publications.json</a> · <a href="https://rosarionapoli99.github.io/publications.bib">BibTeX</a></footer>
+<footer>Last updated 2026-12-22. Machine-readable: <a href="https://rosarionapoli99.github.io/llms.txt">llms.txt</a> · <a href="https://rosarionapoli99.github.io/llms-full.txt">llms-full.txt</a> · <a href="https://rosarionapoli99.github.io/publications.json">publications.json</a> · <a href="https://rosarionapoli99.github.io/publications.bib">BibTeX</a></footer>
 </main></body></html>
