@@ -1,8 +1,39 @@
 {
  "author": "Rosario Napoli",
  "orcid": "https://orcid.org/0009-0006-2760-9889",
- "updated": "2026-12-22",
+ "updated": "2026-12-28",
  "publications": [
+  {
+   "title": "Unveiling Hidden Molecular Patterns Through Graph Data Science-Driven Multi-Omics Integration in Malignant Pleural Mesothelioma",
+   "authors": [
+    "Rosario Napoli",
+    "Maria Fazio",
+    "Gabriele Morabito",
+    "Antonio Celesti",
+    "Massimo Villari",
+    "Fabrizio Celesti"
+   ],
+   "year": 2027,
+   "date": "2026-12-23",
+   "venue_full": "International Journal of Molecular Sciences, 28(1), 67 (2027)",
+   "doi": "10.3390/ijms0004705504",
+   "arxiv": null,
+   "pdf": null,
+   "abstract": "Malignant pleural mesothelioma (MPM) is a rare and aggressive thoracic malignancy arising from the mesothelial lining of the pleura, characterized by marked molecular heterogeneity that extends beyond traditional histopathological classifications. Conventional multi-omics integration approaches have enabled the development of more clinically relevant morpho-molecular classifications of MPM. However, these may not fully capture higher-order relationships across molecular layers. Here, we present a Graph Data Science-driven methodology for multi-omics integration in MPM, applied to the TCGA cohort and evaluated in the independent MESOMICS cohort. Leveraging a Knowledge Graph to model heterogeneous molecular features and their relationships, we characterized the graph structure through consensus community detection and local centrality analysis. The resulting classification identified an immune-enriched patient class in both cohorts, supported by separately derived immune infiltration estimates, as well as an additional MESOMICS class characterized by transcriptional alterations in the Hippo pathway. The consensus classes were associated with overall survival in both cohorts, including after adjustment for clinical variables and tumor purity. Furthermore, chromatin-modifying enzymes were enriched among highly central genes across the two cohorts when evaluated on the pathway-free network. Overall, this graph-based framework provides novel molecular insights into MPM heterogeneity, identifies candidate biomarkers, and generates testable hypotheses for molecular patient stratification.",
+   "keywords": [
+    "malignant pleural mesothelioma",
+    "multi-omics integration",
+    "knowledge graph",
+    "graph data science",
+    "community detection",
+    "centrality analysis",
+    "TCGA",
+    "MESOMICS",
+    "patient stratification",
+    "biomarkers"
+   ],
+   "url": "https://rosarionapoli99.github.io/papers/graph-data-science-multi-omics-mesothelioma-ijms2026/"
+  },
   {
    "title": "From Simple Road Graphs to Event-Centric Knowledge Graphs for Urban Road Safety Analysis",
    "authors": [
